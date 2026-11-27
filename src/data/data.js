@@ -65,6 +65,17 @@ export const projects = [
   github_link: "https://github.com/Karunya-3/Resume-Screening",
   live_demo: ""
 },
+  {
+  id: 7,
+  title: "Fair AI – Bias Detection in Interview Responses",
+  description: "An AI/ML-based application that identifies potential bias in interview responses using Natural Language Processing and transformer-based models.",
+  technologies: ["Python", "Machine Learning", "NLP", "BERT", "Hugging Face Transformers"],
+  image: "/images/fairai.png",
+  details:
+    "Collaborated in a team of five to develop a bias detection system for interview responses. Used a pre-trained BERT model with sequence classification to analyze text and classify responses as biased or unbiased.",
+  github_link: "https://github.com/Karunya-3/FairAi",
+  live_demo: ""
+},
 ];
 
 export const skills = {
