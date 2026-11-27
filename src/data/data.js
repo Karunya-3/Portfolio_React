@@ -55,7 +55,24 @@ export const skills = {
 };
 export const experiences = [
   {
-    id: 1,
+  id: 1,
+  title: "Intern",
+  company: "Lumora Systems",
+  period: "May 2026-July 2026",
+  image: "/images/lumora-logo.png", // Add your logo image
+  responsibilities: [
+    "Developed an end-to-end vendor website management application",
+    "Implemented web scraping using Cheerio for customer support chatbot integration",
+    "Integrated OpenCV for automated background removal from uploaded images"
+  ],
+  achievements: [
+    { icon: "🏆", text: "Successfully developed an end-to-end vendor management application" },
+    { icon: "⭐", text: "Integrated web scraping to enhance chatbot functionality" },
+    { icon: "📊", text: "Implemented automated image processing using OpenCV" }
+  ]
+},
+  {
+    id: 3,
     title: "Intern",
     company: "NSTL (DRDO)",
     period: "May 2024 - July 2024",
@@ -90,7 +107,7 @@ export const experiences = [
     ]
   },
   {
-    id: 3,
+    id: 5,
     title: "Open Source Contributor",
     company: "Code Social",
     period: "November 2025 - January 2026",
