@@ -42,7 +42,29 @@ export const projects = [
       "Built a real-time chat application using React and Socket.io.",
     github_link: "https://github.com/Karunya-3/Chat-Application",
     live_demo: "https://chat-application-lemon-chi.vercel.app/"
-  }
+  },
+  {
+  id: 5,
+  title: "AI-Powered Vendor Website Builder",
+  description: "A full-stack platform that enables vendors and small businesses to generate, customize, and manage online stores using AI.",
+  technologies: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Gemini API", "Cheerio", "OpenCV"],
+  image: "/images/vendor.png",
+  details:
+    "Developed an AI-powered website builder featuring automated website generation, website scraping, AI chatbot assistance, product management, order tracking, and image background removal.",
+  github_link: "https://github.com/Karunya-3/vendor-website-builder",
+  live_demo: ""
+},
+  {
+  id: 6,
+  title: "AI-Based Resume Screening & Job Recommendation System",
+  description: "An AI-powered application that evaluates resumes, generates ATS scores, extracts relevant skills, and recommends suitable job roles.",
+  technologies: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "MongoDB", "Gemini API", "Machine Learning"],
+  image: "/images/resume-screening.png",
+  details:
+    "Developed an intelligent resume screening system with PDF resume parsing, automated skill extraction, ML-based ATS scoring, and Gemini-powered personalized job recommendations.",
+  github_link: "https://github.com/Karunya-3/Resume-Screening",
+  live_demo: ""
+},
 ];
 
 export const skills = {
