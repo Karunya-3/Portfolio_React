@@ -12,7 +12,7 @@ export default function Home() {
           <div className="row align-items-center">
             <div className="col-lg-8">
               <h1 className="display-3 fw-bold mb-3">Aravapalli Karunya</h1>
-              <p className="lead">Developer, ML enthusiast</p>
+              <p className="lead">Developer, AI/ML enthusiast </p>
               <p className="tagline">
                 I transform ideas into seamless digital experiences with the power of modern web technologies.
               </p>
@@ -26,24 +26,30 @@ export default function Home() {
 
       
       {/* About Section */}
+
 <section id="about" className="py-5">
   <div className="container">
     <div className="row align-items-center">
       <div className="col-lg-7">
         <h2 className="text-success mb-4">About Me</h2>
+
         <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          Hello! I'm Karunya, a passionate developer and AI/ML enthusiast.
+          Hello! I'm Karunya, a final-year Information Technology student at <b>Andhra University</b>, passionate about software development, Artificial Intelligence, and building innovative technology solutions.
         </p>
+
         <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          I'm a B.Tech Information Technology student at <b>Andhra University</b>, passionate about building responsive and modern web applications and developing AI/ML solutions.
+          I enjoy developing full-stack web applications and exploring <b>Machine Learning, Deep Learning, NLP, and Generative AI</b> to solve real-world problems. My technical experience includes Java, Python, React, Node.js, Flask, and MongoDB.
         </p>
+
         <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          I work with technologies like React, Flask,<b> MERN </b> to create efficient digital solutions. I have a good foundation in <b>Data Structures and Algorithms</b> and actively apply them in problem-solving. I leverage a robust understanding of ML and AI to successfully integrate intelligent systems that drive results.
+          I have a strong foundation in <b>Data Structures and Algorithms</b> and actively strengthen my problem-solving skills. I have hands-on experience with AI-driven applications, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), semantic search, and intelligent automation.
         </p>
+
         <p style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          Quick to learn and adapt, I thrive on turning ideas into user-friendly, impactful and integrated applications. My goal is to grow as a developer while contributing to meaningful tech solutions and developing intelligent systems.
+          I'm always eager to learn emerging technologies, take on challenging problems, and transform ideas into impactful applications. My goal is to grow as a software engineer while contributing to innovative products across software development and AI.
         </p>
       </div>
+
       <div className="col-lg-5 text-center">
         <img
           src="/images/portfolio.jpg"
@@ -54,6 +60,7 @@ export default function Home() {
     </div>
   </div>
 </section>
+
 
       {/* Skills Section */}
       <section id="skills" className="py-5">
