@@ -6,60 +6,73 @@ import { Link } from "react-router-dom";
 export default function Home() {
   return (
     <>
-      {/* Hero Section */}
-      <section id="home" className="d-flex align-items-center">
+      {/* Hero + About Section */}
+      <section id="home" className="hero-section py-5">
         <div className="container">
-          <div className="row align-items-center">
-            <div className="col-lg-8">
-              <h1 className="display-3 fw-bold mb-3">Aravapalli Karunya</h1>
-              <p className="lead">Developer, AI/ML enthusiast </p>
-              <p className="tagline">
-                I transform ideas into seamless digital experiences with the power of modern web technologies.
+          <div className="row align-items-center min-vh-80">
+
+            {/* Left Content */}
+            <div className="col-lg-7 order-2 order-lg-1">
+
+              <p className="text-success fw-semibold mb-3">
+                HELLO, I'M
               </p>
-              <a href="#projects" className="btn btn-outline-success btn-lg mt-3">
-                View My Work
-              </a>
+
+              <h1 className="display-3 fw-bold mb-3">
+                Aravapalli <span className="text-success">Karunya</span>
+              </h1>
+
+              <h3 className="mb-4">
+                Software Developer | AI/ML Enthusiast
+              </h3>
+
+              <p className="hero-description mb-4">
+                I'm a final-year Information Technology student at
+                <b> Andhra University</b>, passionate about building
+                innovative software solutions and intelligent applications.
+
+                With a strong foundation in Data Structures and Algorithms,
+                I enjoy developing full-stack applications and exploring
+                Artificial Intelligence, Machine Learning, NLP, and
+                Generative AI to solve real-world problems.
+
+                I love turning ideas into practical solutions and continuously
+                learning technologies that create meaningful impact.
+              </p>
+
+
+              {/* Buttons */}
+              <div className="d-flex flex-wrap gap-3">
+                <a href="#projects" className="btn btn-success btn-lg">
+                  View My Work
+                </a>
+
+                <a href="#contact" className="btn btn-outline-success btn-lg">
+                  Contact Me
+                </a>
+              </div>
+
             </div>
+
+            {/* Right Image */}
+
+
+            <div className="col-lg-5 text-center order-1 order-lg-2 mb-5 mb-lg-0">
+  <div className="profile-wrapper">
+    <img
+      src="/images/portfolio-nobg.png"
+      alt="Karunya"
+      className="profile-img"
+    />
+  </div>
+</div>
+
+
+
           </div>
         </div>
       </section>
 
-      
-      {/* About Section */}
-
-<section id="about" className="py-5">
-  <div className="container">
-    <div className="row align-items-center">
-      <div className="col-lg-7">
-        <h2 className="text-success mb-4">About Me</h2>
-
-        <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          Hello! I'm Karunya, a final-year Information Technology student at <b>Andhra University</b>, passionate about software development, Artificial Intelligence, and building innovative technology solutions.
-        </p>
-
-        <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          I enjoy developing full-stack web applications and exploring <b>Machine Learning, Deep Learning, NLP, and Generative AI</b> to solve real-world problems. My technical experience includes Java, Python, React, Node.js, Flask, and MongoDB.
-        </p>
-
-        <p className="mb-3" style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          I have a strong foundation in <b>Data Structures and Algorithms</b> and actively strengthen my problem-solving skills. I have hands-on experience with AI-driven applications, including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), semantic search, and intelligent automation.
-        </p>
-
-        <p style={{ color: '#ffffff', fontWeight: '300', fontSize: '1.1rem' }}>
-          I'm always eager to learn emerging technologies, take on challenging problems, and transform ideas into impactful applications. My goal is to grow as a software engineer while contributing to innovative products across software development and AI.
-        </p>
-      </div>
-
-      <div className="col-lg-5 text-center">
-        <img
-          src="/images/portfolio.jpg"
-          alt="Karunya"
-          className="profile-img img-fluid"
-        />
-      </div>
-    </div>
-  </div>
-</section>
 
 
       {/* Skills Section */}
@@ -125,7 +138,7 @@ export default function Home() {
         </div>
       </section>
 
-      
+
 
       {/* Coding Profiles & Community Section */}
       <section id="coding-profiles" className="py-5">
